@@ -1,7 +1,7 @@
-+-----------+----------+---------+
-| Producto  | Cantidad | Precio  |
-+-----------+----------+---------+
-| banana    |   20     |  1.00   |
-| frutilla  |   30     |  0.30   |
-| manzanas  |   10     |  0.50   |
-+-----------+----------+---------+
++-------------+---------------------------+--------------------+
+|  Cliente    |          Correo           |      Ciudad        |
++-------------+---------------------------+--------------------+
+| Juan Pérez  | juan.perez@example.com    |    Quito           |
+| Ana Torres  | ana.torres@example.com    |    Guayaquil       |
+| Luis Gómez  | luis.gomez@example.com    |    Cuenca          |
++-------------+---------------------------+--------------------+
